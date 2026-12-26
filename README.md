@@ -13,14 +13,25 @@ Free community tool for an existing offline installation. No game, account or sa
 | **Desktop** | 外置版适合独立编辑存档。在可写目录运行 EXE，选择同一个启动器目录。需要游戏内规则时，请同时安装同版 Setup。 | Run the standalone editor from a writable folder and select the launcher directory. For runtime rules, also install the matching Setup release. |
 | **.sha256** | 可选校验文件。用 PowerShell 的 `Get-FileHash` 计算 EXE 的 SHA-256，与同名校验文件比较。 | Optional checksum. Use PowerShell’s `Get-FileHash` on the EXE and compare the SHA-256 digest with the matching file. |
 
-**R31** · [安装版 / Setup](https://github.com/zccwd/TFD-GM-Releases/releases/download/r31/TFD-GM-Setup-0.7.3-R31.exe) · [外置版 / Desktop](https://github.com/zccwd/TFD-GM-Releases/releases/download/r31/TFD-GM-Desktop-0.7.3-R31.exe)
+**R32** · [安装版 / Setup](https://github.com/zccwd/TFD-GM-Releases/releases/download/r32/TFD-GM-Setup-0.7.3-R32.exe) · [外置版 / Desktop](https://github.com/zccwd/TFD-GM-Releases/releases/download/r32/TFD-GM-Desktop-0.7.3-R32.exe)
 
-GitHub 附件名用 R31 代替中文名。校验文件内保留原中文文件名，请按 Setup 或 Desktop 对应比较每行开头的 64 位哈希值。  
-GitHub filenames use R31 in place of the Chinese title. The checksum files retain the original filenames. Match the edition and compare the first 64 characters of the checksum line.
+## 一键卸载与旧版兼容 / Uninstall and legacy support
 
-**R31 手动升级 / Manual upgrade**  
-从 Release 下载完整 EXE。已安装 R30 的用户需运行 R31 Setup 并重新启动游戏，才能加载分解修复。仅替换外置版无法更新已安装的游戏规则。  
-Download the full EXE from Releases. If you installed R30, run R31 Setup and restart the game to load the dismantling fix. Replacing Desktop alone leaves the installed runtime rules unchanged.
+**手动更新或卸载请下载 R32 Setup。旧版可直接卸载，无需先升级。**  
+**Download R32 Setup for manual updates or removal. Older installations do not need to be upgraded first.**
+
+1. 完全退出游戏、启动器和 GM，运行 R32 Setup。  
+   Close the game, launcher and GM, then open R32 Setup.
+2. 选择含 `启动器.cmd` 的离线启动器目录，点击 **一键卸载 GM** 并确认路径。  
+   Select the folder containing `启动器.cmd`, click **一键卸载 GM** (Uninstall GM) and confirm the path.
+3. 安装程序从包内恢复并校验 23 个原版文件，移除 4 个 GM 脚本，将整个 GM 目录及配置移到 `backups`。无需旧安装备份。  
+   Setup restores and verifies 23 original files, removes four GM scripts and moves the GM directory and its preferences to `backups`. No earlier installation backup is required.
+
+**账号、存档及已写入的修改会保留。**「还原上次安装」只回退一次安装。独立下载的 Desktop EXE 不受影响。  
+**Accounts, saves and edits already written to saves are preserved.** Restore Last Installation rolls back one installation. The standalone Desktop EXE is unaffected.
+
+已验证 R21、R30、R31 直接卸载。其余旧版按文件校验值识别，未知后端改动会阻止卸载，以免覆盖其他补丁。仅适用于 0.7.3 / 786341。  
+Direct removal was tested with R21, R30 and R31. Other legacy builds are recognized by checksum. Unknown backend changes stop removal to protect other patches. Only for 0.7.3 / 786341.
 
 ## 功能指南 / Feature guide
 
