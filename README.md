@@ -13,6 +13,11 @@ Free community tool for an existing offline installation. No game, account or sa
 | **Desktop** | 外置版适合独立编辑存档。在可写目录运行 EXE，选择同一个启动器目录。需要游戏内规则时，请同时安装同版 Setup。 | Run the standalone editor from a writable folder and select the launcher directory. For runtime rules, also install the matching Setup release. |
 | **.sha256** | 可选校验文件。用 PowerShell 的 `Get-FileHash` 计算 EXE 的 SHA-256，与同名校验文件比较。 | Optional checksum. Use PowerShell’s `Get-FileHash` on the EXE and compare the SHA-256 digest with the matching file. |
 
+**R31** · [安装版 / Setup](https://github.com/zccwd/TFD-GM-Releases/releases/download/r31/TFD-GM-Setup-0.7.3-R31.exe) · [外置版 / Desktop](https://github.com/zccwd/TFD-GM-Releases/releases/download/r31/TFD-GM-Desktop-0.7.3-R31.exe)
+
+GitHub 附件名用 R31 代替中文名。校验文件内保留原中文文件名，请按 Setup 或 Desktop 对应比较每行开头的 64 位哈希值。  
+GitHub filenames use R31 in place of the Chinese title. The checksum files retain the original filenames. Match the edition and compare the first 64 characters of the checksum line.
+
 **R31 手动升级 / Manual upgrade**  
 从 Release 下载完整 EXE。已安装 R30 的用户需运行 R31 Setup 并重新启动游戏，才能加载分解修复。仅替换外置版无法更新已安装的游戏规则。  
 Download the full EXE from Releases. If you installed R30, run R31 Setup and restart the game to load the dismantling fix. Replacing Desktop alone leaves the installed runtime rules unchanged.
